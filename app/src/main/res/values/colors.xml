@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="teal">#1F7A82</color>
+    <color name="teal_claro">#DCEFF0</color>
+    <color name="coral">#F26B5B</color>
+    <color name="coral_claro">#FDE4E0</color>
+    <color name="crema">#FBF8F4</color>
+    <color name="tinta">#17363B</color>
+    <color name="gris">#7C8A8C</color>
+    <color name="borde">#EAE3DA</color>
+    <color name="white">#FFFFFF</color>
+</resources>
